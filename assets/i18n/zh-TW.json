@@ -194,6 +194,8 @@
     "mouse-left-click": "滑鼠左鍵點擊",
     "mouse-right-click": "滑鼠右鍵點擊",
     "mouse-middle-click": "滑鼠中鍵點擊",
+    "quaternary-keymap-left": "旗標層（左）",
+    "quaternary-keymap-right": "旗標層（右）",
     "tertiary-keymap-left": "功能層（左）",
     "tertiary-keymap-right": "功能層（右）",
     "secondary-keymap-left": "數字層（左）",
