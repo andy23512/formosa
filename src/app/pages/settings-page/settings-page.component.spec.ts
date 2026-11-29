@@ -110,7 +110,7 @@ describe('SettingsPageComponent', () => {
       expect(component.supportedLanguages.map((l) => l.id)).toEqual([
         UiLanguage.EN,
         UiLanguage.ZH_TW,
-        UiLanguage.JP,
+        UiLanguage.JA,
       ]);
     });
 
@@ -132,8 +132,8 @@ describe('SettingsPageComponent', () => {
     });
 
     it('can be chosen by code too', () => {
-      component.setLanguage(UiLanguage.JP);
-      expect(store.uiLanguage()).toBe(UiLanguage.JP);
+      component.setLanguage(UiLanguage.JA);
+      expect(store.uiLanguage()).toBe(UiLanguage.JA);
     });
 
     it('persists the choice', async () => {
@@ -142,7 +142,7 @@ describe('SettingsPageComponent', () => {
       const saved = Object.entries(localStorage).find(([k]) =>
         k.includes('languageSetting'),
       );
-      expect(saved?.[1]).toContain('jp');
+      expect(saved?.[1]).toContain('ja');
     });
   });
 });
